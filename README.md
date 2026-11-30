@@ -8,7 +8,7 @@ This repository is the official distribution channel for **Noctis Constellation 
 
 **[Download Noctis Constellation for Mac](https://github.com/noctis-oss/noctis-constellation-releases/releases/latest/download/Noctis-Constellation.dmg)** (latest version), or pick a version on the [Releases](https://github.com/noctis-oss/noctis-constellation-releases/releases) page.
 
-Start a **14-day free trial**. **No account. No credit card. Full app.**
+**Free.** No account. No license key. The full app, on every Mac you want, for any work: personal, academic or commercial.
 
 > The application is distributed as a signed and notarized macOS disk image (`.dmg`). Open it, drag Noctis Constellation to Applications, and open it from there.
 
@@ -20,21 +20,19 @@ Start a **14-day free trial**. **No account. No credit card. Full app.**
 
 ### Updates
 
-The app tells you when a newer version is published here. Download it and replace the app in Applications; your settings, trial and license are kept.
+The app tells you when a newer version is published here. Download it and replace the app in Applications; your settings are kept.
 
-## License
+## Terms of use
 
-Noctis Constellation is proprietary commercial software.
+Since version 1.1.0, Noctis Constellation is free. It is proprietary software, licensed at no cost: you may use it freely and share it by pointing people to its official download page, but not redistribute copies.
 
-**$19.99 USD · One-time purchase · All of version 1 · Up to 3 Macs**
+[Terms of use](https://noctis-oss.org/products/constellation/terms) · [Privacy](https://noctis-oss.org/privacy#constellation)
 
-**[Buy a license](https://noctis-oss.org/products/constellation/buy)**. A license is not required during the 14-day trial. After the trial ends, a valid license key is required to continue using the application. Refunds are available within 14 days of purchase.
-
-[License terms](https://noctis-oss.org/products/constellation/terms) · [Privacy](https://noctis-oss.org/privacy#constellation)
+**Bought a license for version 1.0?** Thank you. You don't need to do anything: the free version works without it.
 
 ## Support
 
-Lost license key, moving to another Mac, refunds or problems: **https://noctis-oss.org/support**
+Questions or problems: **https://noctis-oss.org/support**
 
 ## Source Code
 
